@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       provider: "google",tagId: 'G-B2PTHEZ4T5'
     },
     locale: "en-US",
-    baseUrl: "quartz.jzhao.xyz",
+    baseUrl: "eileens-notes.pages.dev",
     ignorePatterns: ["private", "templates", ".obsidian", "content/Private/**"],
     defaultDateType: "modified",
     theme: {

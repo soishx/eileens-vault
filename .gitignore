@@ -10,3 +10,6 @@ private/
 .replit
 replit.nix
 # content/csa-past-papers/*.pdf
+
+# local-only notes (keep on disk, don't publish)
+content/Quartz Frequent Commands.md

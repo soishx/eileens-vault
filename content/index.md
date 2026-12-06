@@ -15,5 +15,3 @@ This website contains Eileen Gao's AP Notes. Navigate across notes using either 
 
 由于笔记写成之初并未考虑到发表的需求，部分表述不清晰，欢迎微信讨论和建议。
 
-微信号：Eileeen_G
-
