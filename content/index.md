@@ -13,5 +13,3 @@ This website contains Eileen Gao's AP Notes. Navigate across notes using either 
 
 2026年的 AP CSA 考试将会使用新的课程大纲，删除了 inheritance 和 recursion 的章节，新增了 text files 和 data sets （新增部分的笔记未来会更新，stay tuned）。课程和考试的变化看[这里](https://apcentral.collegeboard.org/courses/ap-computer-science-a/future-revisions)。完整的课程大纲看[这里](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf)。
 
-由于笔记写成之初并未考虑到发表的需求，部分表述不清晰，欢迎微信讨论和建议。
-
