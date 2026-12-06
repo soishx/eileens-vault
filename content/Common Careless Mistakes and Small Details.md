@@ -8,7 +8,7 @@ modified: 2025-09-04T14:35:39.3939+08:00
 - in general, **public methods** in a class **cannot** be called from another class unless:
 	1. **The class is referenced explicitly** (e.g., `ClassName.method()` for static methods).
 	2. **The method is called on an instance** of that class (e.g., `obj.method()` for instance methods).
-- && 比 || 优先运算 [[01-Basics#Order of Operation|Operator Precedence]]
+- && takes precedence over || [[01-Basics#Order of Operation|Operator Precedence]]
 - only "new" keyword create new memory address (object)
-- 用变量进行判断不会改变其本身，例如 `if(x / 10 % 2 == 0)` 和 `while(y > 0)`
+- Using a variable in a condition does not change the variable itself, for example `if(x / 10 % 2 == 0)` and `while(y > 0)`
 - **Generally, `str.substring(str.length())` returns an empty string.** It doesn't throw [[Runtime & Compile-time Errors#^b77118|out of bounds exception]].

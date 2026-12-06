@@ -19,17 +19,6 @@ The notes are mostly in English, with some Chinese annotations on the points I f
 - Version-controlled on GitHub and deployed as a static site on Cloudflare Pages
 - Customized theme colors and a dual created/modified date display
 
-## Run locally
-
-Requires Node.js 22 or newer.
-
-```bash
-npm ci
-npx quartz build --serve
-```
-
-Then open http://localhost:8080.
-
 ## Credits and license
 
 Built on [Quartz](https://github.com/jackyzha0/quartz) by Jacky Zhao, released under the MIT License (see `LICENSE.txt`). The notes in `content/` are my own.
