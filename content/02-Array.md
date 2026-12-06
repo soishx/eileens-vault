@@ -14,7 +14,7 @@ modified: 2025-08-29T10:16:47.4747+08:00
 ## For-each loop
 - used for array and [[03-ArrayList|arraylist]]
 - aka enhanced for-loop
-- **只读**，修改的是参数的副本，不影响参数（**这一性质只针对primitive types**, 不针对reference types）
+- **Read-only**: you modify a copy of the element, so the original array is unaffected (**this only holds for primitive types**, not reference types)
 ```java
    for (typeName variableName : arrayName){
 	//statements
@@ -23,7 +23,7 @@ modified: 2025-08-29T10:16:47.4747+08:00
 
 ## Common Algorithms
 ### Maximum / Minimum
-用maximum举例
+Using maximum as the example:
 ```java
 int largest = values[0]; //initialize
 
@@ -34,9 +34,9 @@ for(int i = 1; i < values.length; i++){
 	}
 }
 ```
-- 其中 line 1 有两种写法
-	1. 一种如上：把初始值定为 array 里的一个数
-	2. 另一种如下：取 Integer class 的最小值 （找 minimum 时取 MAX_VALUE）
+- There are two ways to write line 1
+	1. One is shown above: set the initial value to one of the numbers in the array
+	2. The other is shown below: start from the minimum value of the Integer class (when finding a minimum, start from MAX_VALUE)
 ```java
 	   int largest = Integer.MIN_VALUE;
 ```
@@ -83,7 +83,7 @@ int temp;
 for(int i = 0; i < values.length / 2; i++){
 //swap
 	temp = values[values.length - 1 - i];
-	values[values.length - 1 - i] = values[i];  //互换元素的index相加等于length - 1
+	values[values.length - 1 - i] = values[i];  //the indices of the two swapped elements add up to length - 1
 	values[i] = temp;
 }
 
@@ -92,8 +92,8 @@ for(int e: values){
 }
 ```
 
-题型：
+Common question type:
 intended to return true if \[condition\], return false otherwise
-- initialize: 两种 condition 中更难达到的那种
+- initialize: whichever of the two conditions is harder to satisfy
 	- e.g. check if an int\[\] is decreasing --> initialize to true
-- 用循环检查，发现反例则赋值为相反 boolean value
+- Loop through to check; when you find a counterexample, set it to the opposite boolean value

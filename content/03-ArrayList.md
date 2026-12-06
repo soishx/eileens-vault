@@ -9,7 +9,7 @@ modified: 2025-08-29T10:18:54.5454+08:00
 	- class
 	- Integer / Double / Boolean
 - **size is changeable**
-- 可以直接打印（array不行）
+- Can be printed directly (an array can't)
 ## Declaration
 example:
 ```java

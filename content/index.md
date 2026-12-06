@@ -5,11 +5,26 @@ created: 2025-08-25T08:52:29.2929+08:00
 modified: 2025-08-29T11:47:19.1919+08:00
 ---
 
-This website contains Eileen Gao's AP Notes. Navigate across notes using either the explorer or internal links and within notes using the table of contents.
+Hi, I'm Eileen, a computer science student. This site collects the notes I wrote while studying AP Computer Science A, the Java course I took in high school. I wrote them to make sure I truly understood each idea, and I kept refining them because I enjoy working out why the tricky parts of a language behave the way they do.
 
-这些是我个人在学习 CSA 时整理的笔记，对于难点和考试中的易错点记录比较详细，基础部分较为简洁。如果需要关于 primitive types, using objects, boolean expressions & if-statements, 和 iteration 的完整课程，请访问 [Bill Barnum 的视频列表](https://www.youtube.com/playlist?list=PLmpmyPywZ440vPqpAPeUkE-TeKifbS45W)。
+## How to use these notes
 
-考试的时候允许参考 [Java Quick Reference](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf)。参考里对每个内置方法的作用介绍得很清晰，笔记里没有过多赘述，**特别需要注意的是 [[03-ArrayList#Comparison of String, Array, and Arraylist|String, Array, 和 ArrayList 三个类中提取元素和长度的方法之间的对比]]。[[01-Basics#Common Algorithms|01]], [[02-Array#Common Algorithms|02]], [[03-ArrayList#Common Algorithms|03]] 笔记中的 Common Algorithms 需要记忆，考试中一定会遇到。**
+Move between notes with the explorer or the internal links, and move around inside a note with its table of contents.
 
-2026年的 AP CSA 考试将会使用新的课程大纲，删除了 inheritance 和 recursion 的章节，新增了 text files 和 data sets （新增部分的笔记未来会更新，stay tuned）。课程和考试的变化看[这里](https://apcentral.collegeboard.org/courses/ap-computer-science-a/future-revisions)。完整的课程大纲看[这里](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf)。
+The notes go into detail on the hard concepts and on the mistakes that are easy to make under exam conditions, and stay brief on the basics. For a full walkthrough of the fundamentals (primitive types, using objects, boolean expressions and if-statements, and iteration), I recommend [Bill Barnum's video playlist](https://www.youtube.com/playlist?list=PLmpmyPywZ440vPqpAPeUkE-TeKifbS45W).
 
+## Exam tips
+
+- The exam lets you use the [Java Quick Reference](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf). It describes every built-in method clearly, so I haven't repeated that material here.
+- One comparison deserves extra attention: [[03-ArrayList#Comparison of String, Array, and Arraylist|how String, Array, and ArrayList each retrieve elements and report their length]].
+- Learn the Common Algorithms in notes [[01-Basics#Common Algorithms|01]], [[02-Array#Common Algorithms|02]], and [[03-ArrayList#Common Algorithms|03]]. Expect to see them on the exam.
+
+## Course changes
+
+College Board has revised the AP Computer Science A framework. The inheritance unit has been removed, text files and data sets have been added, and the units have been consolidated into four. Recursion is still part of the course. You can read the details in [College Board's summary of the changes](https://apcentral.collegeboard.org/courses/ap-computer-science-a/future-revisions) and the [full course and exam description](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf).
+
+My notes still follow the earlier structure, and I haven't yet written up the new material on text files and data sets.
+
+## A note on the writing
+
+I wrote most of these notes for my own review before I thought of sharing them, so some explanations are terse. Treat them as a companion to the course materials.

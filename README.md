@@ -1,18 +1,35 @@
-# Quartz v4
+# Eileen's Notes
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+A personal study-notes website for **AP Computer Science A** (Java), written while I was in high school and published as a static site.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
-Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility and ease-of-use.
+🔗 **Live site:** https://eileens-notes.pages.dev/
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## What's on the site
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+- Six core notes: Basics, Array, ArrayList, 2D Array, Writing Classes, and Searching and Sorting
+- An overview of Java compile-time and runtime errors
+- A short list of common careless mistakes and easy-to-miss details for the exam
 
-## Sponsors
+The notes are mostly in English, with some Chinese annotations on the points I found hardest. They go into more detail on tricky topics and exam pitfalls, and stay brief on the basics.
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+## How it's built
+
+- [Quartz v4](https://quartz.jzhao.xyz/) static site generator (TypeScript, Node.js)
+- Notes written in Markdown with [Obsidian](https://obsidian.md/), using wiki-style internal links
+- Version-controlled on GitHub and deployed as a static site on Cloudflare Pages
+- Customized theme colors and a dual created/modified date display
+
+## Run locally
+
+Requires Node.js 22 or newer.
+
+```bash
+npm ci
+npx quartz build --serve
+```
+
+Then open http://localhost:8080.
+
+## Credits and license
+
+Built on [Quartz](https://github.com/jackyzha0/quartz) by Jacky Zhao, released under the MIT License (see `LICENSE.txt`). The notes in `content/` are my own.

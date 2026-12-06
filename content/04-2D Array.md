@@ -5,7 +5,7 @@ modified: 2025-09-04T14:35:01.011+08:00
 ---
 ## Declaration and Initialization
 ```java
-int[][] values = new int[3][4]; //顺序是[行][列]
+int[][] values = new int[3][4]; //the order is [row][column]
 int[][] values = {{5,8,7,2},{0,1,-1,-3}{1,3,0,2}};
 ```
 
@@ -16,7 +16,7 @@ int[][] values = {{5,8,7,2},{0,1,-1,-3}{1,3,0,2}};
 - get the number of columns: `int c = values[0].length;`
 
 ## Traversal
-### row-major order 行优先遍历
+### row-major order
 ```java
 for(int r = 0; r < values.length; r++){
 	for(int c = 0; c < values[0].length; c++){
@@ -25,7 +25,7 @@ for(int r = 0; r < values.length; r++){
 }
 ```
 
-### column-major order 列优先遍历
+### column-major order
 ```java
 for(int c = 0; c < values[0].length; c++){
 	for(int r = 0; r < values.length; r++){

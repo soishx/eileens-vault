@@ -13,9 +13,9 @@ This note summarizes key points you need to know before [[05-Writing Classes|wri
 1. String
 2. Objects
 
-==The two types are different: Primitive Types store values, Reference Types store address (可以理解为快捷方式？==
+==The two types are different: Primitive Types store values, Reference Types store address (you could think of it as a shortcut?==
 
-## String 字符串
+## String
 
 sequences of characters: letters, numbers, punctuation, spaces. . .
 
@@ -27,21 +27,21 @@ String name = "Eileen";
 
 - numeric value can be concatenated to a string
 - Whenever one of the arguments of the + operator is a string, the other one also becomes a string.
-- ==括号优先，从左往右算，没有遇到String就按正常的加法算==
+- ==Parentheses first, then evaluate left to right; as long as no String has been met, + is ordinary addition==
 
 ```java
 System.out.println(7 + 8 + (7 + 8) + "Hello" + 7 + 8 + (7 + 8))  //the result should be 30Hello7815
 ```
 
-### Escape Sequences 转义字符序列
+### Escape Sequences
 ![[Pasted image 20241116143859.png|400]]
 
 ### Compare Strings
 1. [ASCII code](https://www.ascii-code.com/#:~:text=ASCII%20printable%20characters%20(character%20code%2032%2D127)): ==digit< capital letter< lowercase letter==
-2. String 的比较只能使用 .equals() 或者 compareTo()，不要使用 \=\=!
+2. Strings can only be compared with .equals() or compareTo(). Never use \=\=!
 
 ### String Concatenations
-- substring 方法的范围截止到 endIndex - 1
+- the range of a substring call stops at endIndex - 1
 - ![[Pasted image 20250420145938.png]]
 
 ## Math Class
@@ -51,7 +51,7 @@ System.out.println(7 + 8 + (7 + 8) + "Hello" + 7 + 8 + (7 + 8))  //the result sh
 - `Math.PI`
 	- a public variable of the type double approximately equal to $\pi$
 - **Math.random() returns a random number \[0,1)**
-- **要产生一个\[k, p\]之间的随机整数:**
+- **To generate a random integer in \[k, p\]:**
   **`(int)(Math.random()*(p-k+1)+k)`**
 - Probability: 
 	- **General Rule: Math.random() < probability**
@@ -68,17 +68,17 @@ System.out.println(7 + 8 + (7 + 8) + "Hello" + 7 + 8 + (7 + 8))  //the result sh
 - = is for assignment
 - == is for equality testing
 ### Logical Operators
-- && (and 且)
-- || (or 或)
-- ! (not 非)
-- **运算顺序**
+- && (and)
+- || (or)
+- ! (not)
+- **Order of operations**
 	1. arithmetic (+, -, x, /, %)
 	2. relational (e.g. \==)
-	3. logical (==先算 && 再算 ||==)
-- 分配律
+	3. logical (==&& is evaluated before ||==)
+- Distributive law
 	- A || (B && C) = (A || B) && (A || C)
   
-### 真值表
+### Truth Tables
 ![[Pasted image 20241211205337.png]]
 - **Applying logical operators**
 ```java
@@ -102,7 +102,7 @@ System.out.println(7 + 8 + (7 + 8) + "Hello" + 7 + 8 + (7 + 8))  //the result sh
 ```
 
 > [!IMPORTANT]
-> ## De Morgan's Law 德摩根定理
+> ## De Morgan's Law
 > - ! (A && B)  is the same as  !A || !B
 > - ! (A || B)  is the same as !A && !B
 >
@@ -134,11 +134,11 @@ several methods have the ==same method name with different parameter lists==
 
 - ==Methods that are exactly the same cannot exist at the same time.== (when a method is called, Java decides which version of it to execute depending on the arguments given)
 
-- ==return type 是 void 的 method==
-	- ==不能用来给变量赋值，return type 和 data type 要对应 （特殊情况是 int 和 double：int 可以给 double 变量赋值，但是 double 不能给 int 变量赋值，因为 double 的范围比 int 大）==
-	- ==不能被打印==
+- ==Methods whose return type is void==
+	- ==Cannot be assigned to a variable. (In general the return type has to match the variable's data type; the special case is int and double: an int can be assigned to a double variable, but a double cannot be assigned to an int variable, because double has a larger range than int.)==
+	- ==Cannot be printed==
 
-## Iteration 循环
+## Iteration
 ### While Loops
 - executes statements repeatedly while the condition is true
 - avoid infinite loops
@@ -151,7 +151,7 @@ while (condition)
 }
 ```
 ### For loops
-- 可改写成 while loop, while loop 前需要 declaration
+- Can be rewritten as a while loop; the loop variable must be declared before the while loop
 
 ```java
 for (initialization; condition; update)
@@ -172,10 +172,10 @@ for (int count = 1; count <= 5; count++)
 a loop that is declared inside another loop
 
 - each time the outer loop runs once, the inner loop will go through a complete cycle
-- 计算次数：
+- Counting the iterations:
     - for (int i = 30; i < 300; i++)
     - i: [30, 300) or [30, 299]
-    - 次数：300-30=270 or 299-30+1=270
+    - Iterations: 300-30=270 or 299-30+1=270
 
 ## If-statements
 1. if () {}
@@ -183,7 +183,7 @@ a loop that is declared inside another loop
 3. if () {} else if {} else {}
 4. if () {} if () {}
 
-**if statements 中，有 else 代表互斥，if 和 else 不能同时执行; 两个 if 代表并列**
+**With if statements, an else makes the branches mutually exclusive (the if and the else can never both run), while two separate ifs are independent of each other**
 
 ## Common Algorithms
 ### Reverse a String
